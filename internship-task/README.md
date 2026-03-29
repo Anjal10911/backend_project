@@ -69,5 +69,4 @@ Once the backend is running, access the interactive docs at:
 - **Load Balancing:** Infrastructure can distribute traffic across multiple instances using Nginx, AWS ALB, or Kubernetes.
 - **Observability:** Logging and monitoring can be integrated natively using tools like Winston, Datadog or Prometheus.
 
-## Screenshots
-*(Add placeholders here later)*
+
